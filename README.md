@@ -12,6 +12,12 @@
 
 **Pretty Diagrams** is an Agent Skill that generates clean, publication-grade technical diagrams—architecture charts, sequence diagrams, state machines, and flowcharts—using hand-crafted SVG instead of cramped raw Mermaid output.
 
+### How To Use
+
+```bash
+npx skills add https://github.com/SolitaryMist/pretty-diagrams
+```
+
 ### Features
 
 - **Custom SVG Geometry**: Clean typography, semantic color hierarchy, rounded pill labels, and dedicated side channels so connector lines never cross over text.
@@ -65,6 +71,12 @@ pretty-diagrams/
 ## 中文
 
 **Pretty Diagrams** 是一个用于生成高颜值技术图的 Agent Skill。它通过手写语义化 SVG 替代粗糙拥挤的原生 Mermaid，支持架构图、时序图、状态机和流程图，并内置 6 套精选视觉风格与 3 倍超清导出流水线。
+
+### 如何使用
+
+```bash
+npx skills add https://github.com/SolitaryMist/pretty-diagrams
+```
 
 ### 核心特性
 
